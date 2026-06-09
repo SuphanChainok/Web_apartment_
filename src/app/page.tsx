@@ -1,5 +1,3 @@
-import styles from "./page.module.css";
-
 const cards = [
   {
     title: "การประชุมหน่วยงาน",
@@ -17,51 +15,53 @@ const cards = [
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <header className={styles.topbar}>
-        <div className={styles.siteHeader}>
-          <div className={styles.brand}>
-            <div className={styles.seal}>PBRU</div>
-            <div className={styles.brandText}>
-              <p>การพัฒนาที่ยั่งยืน</p>
-              <strong>มหาวิทยาลัยราชภัฏเพชรบุรี · SDGs · SCD Rankings</strong>
+    <div className="min-h-screen bg-hero-gradient text-slate-900">
+      <header className="w-full bg-pbru-700/95 shadow-soft text-white">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-5 md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
+            <div className="rounded-3xl bg-white/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.2em] text-white shadow-lg shadow-slate-950/10">
+              PBRU
+            </div>
+            <div>
+              <p className="text-sm opacity-90">การพัฒนาที่ยั่งยืน</p>
+              <strong className="text-base">มหาวิทยาลัยราชภัฏเพชรบุรี · SDGs · SCD Rankings</strong>
             </div>
           </div>
 
-          <nav className={styles.nav}>
-            <a href="#">หน้าแรก</a>
-            <a href="#">SDGs PBRU</a>
-            <div className={styles.navItem}>
-              <a href="#" className={styles.navLink}>SCD PBRU</a>
-              <div className={styles.dropdown}>
-                <a href="#">เกี่ยวกับ SCD PBRU</a>
-                <a href="#">ตัวชี้วัด : SCD PBRU</a>
+          <nav className="flex flex-wrap items-center gap-4 text-sm font-medium">
+            <a href="/" className="transition hover:text-pbru-200">หน้าแรก</a>
+            <a href="#" className="transition hover:text-pbru-200">SDGs PBRU</a>
+            <div className="group relative">
+              <a href="/sustainable/scd" className="inline-flex items-center transition hover:text-pbru-200">SCD PBRU</a>
+              <div className="invisible absolute left-0 top-full mt-2 hidden w-56 rounded-2xl bg-slate-950/95 p-4 text-sm text-white shadow-xl transition duration-200 group-hover:visible group-hover:block">
+                <a href="/AboutPBRU" className="block rounded-xl px-3 py-2 transition hover:bg-pbru-500/20">เกี่ยวกับ SCD PBRU</a>
+                <a href="#" className="block rounded-xl px-3 py-2 transition hover:bg-pbru-500/20">ตัวชี้วัด : SCD PBRU</a>
               </div>
             </div>
-            <a href="#">คณะทำงาน</a>
-            <a className={styles.ctaButton} href="#">ปฏิทินการดำเนินงาน</a>
+            <a href="#" className="transition hover:text-pbru-200">คณะทำงาน</a>
+            <a href="#" className="rounded-full bg-white px-5 py-2 text-pbru-700 shadow-lg shadow-pbru-700/20 transition hover:bg-slate-100">ปฏิทินการดำเนินงาน</a>
           </nav>
         </div>
       </header>
 
-      <main className={styles.main}>
-        <section className={styles.hero}>
-          <div className={styles.heroMeta}>จำนวนผู้ชม : 970</div>
-          <h1>Sustainable Community Development (SCD)</h1>
-          <p className={styles.subtitle}>
-            Phetchaburi Rajabhat University and Sustainable Community Development
-          </p>
-          <div className={styles.heroDivider} />
-          <p className={styles.tagline}>มหาวิทยาลัยพัฒนาชุมชนท้องถิ่นยั่งยืน</p>
+      <main className="mx-auto flex max-w-7xl flex-col gap-12 px-6 py-12">
+        <section className="rounded-[2rem] border border-white/50 bg-white/80 p-8 shadow-soft backdrop-blur-xl sm:p-12">
+          <div className="mb-4 inline-flex rounded-full bg-pbru-100 px-4 py-2 text-sm font-semibold text-pbru-800">
+            จำนวนผู้ชม : 970
+          </div>
+          <h1 className="text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl">Sustainable Community Development (SCD)</h1>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-700">Phetchaburi Rajabhat University and Sustainable Community Development</p>
+          <div className="mt-8 h-1 w-28 rounded-full bg-pbru-500" />
+          <p className="mt-6 text-xl font-medium text-slate-800">มหาวิทยาลัยพัฒนาชุมชนท้องถิ่นยั่งยืน</p>
         </section>
 
-        <section className={styles.cards}>
+        <section className="grid gap-6 md:grid-cols-3">
           {cards.map((card) => (
-            <article key={card.title} className={styles.card}>
-              <div className={styles.cardImage} />
-              <div className={styles.cardContent}>
-                <h2>{card.title}</h2>
-                <p>{card.description}</p>
+            <article key={card.title} className="overflow-hidden rounded-[2rem] border border-slate-200 bg-white p-6 shadow-soft transition hover:-translate-y-1 hover:shadow-xl">
+              <div className="mb-5 h-40 rounded-3xl bg-gradient-to-br from-pbru-100 via-white to-slate-100" />
+              <div className="space-y-3">
+                <h2 className="text-xl font-semibold text-slate-900">{card.title}</h2>
+                <p className="text-slate-600">{card.description}</p>
               </div>
             </article>
           ))}
