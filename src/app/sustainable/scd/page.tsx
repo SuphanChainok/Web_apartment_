@@ -30,12 +30,12 @@ export default function SCDPage() {
 
           <nav className={styles.nav}>
             <a href="/">หน้าแรก</a>
-            <a href="#">SDGs PBRU</a>
+            <a href="">SDGs PBRU</a>
             <div className={styles.navItem}>
               <a href="#" className={styles.navLink}>SCD PBRU</a>
               <div className={styles.dropdown}>
-                <a href="#">เกี่ยวกับ SCD PBRU</a>
-                <a href="#">ตัวชี้วัด : SCD PBRU</a>
+                <a href="/AboutPBRU">เกี่ยวกับ SCD PBRU</a>
+                <a href="">ตัวชี้วัด : SCD PBRU</a>
               </div>
             </div>
             <a href="#">คณะทำงาน</a>

@@ -55,25 +55,6 @@ export default function Home() {
           <p className={styles.tagline}>มหาวิทยาลัยพัฒนาชุมชนท้องถิ่นยั่งยืน</p>
         </section>
 
-        <section className={styles.featureCard}>
-          <div className={styles.featureVisual}>
-            <div className={styles.featureBadge}>SCD PBRU</div>
-          </div>
-          <div className={styles.featureBody}>
-            <div className={styles.featureLabel}>SCD PBRU 2025</div>
-            <h2>รายงานและตัวชี้วัดชุมชนยั่งยืนประจำปี</h2>
-            <p className={styles.featureDescription}>
-              อัปเดตข้อมูลการพัฒนาชุมชนท้องถิ่นและตัวชี้วัด SDG ที่มีผลต่อการจัดอันดับในปี 2025
-            </p>
-            <div className={styles.featureMeta}>
-              <span>1 ธันวาคม 2025 : 11:14 น.</span>
-              <a className={styles.featureLink} href="#">
-                Read More »
-              </a>
-            </div>
-          </div>
-        </section>
-
         <section className={styles.cards}>
           {cards.map((card) => (
             <article key={card.title} className={styles.card}>
